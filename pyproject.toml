@@ -1,0 +1,8 @@
+[project]
+name = "llm-inference-lab"
+version = "0.1.0"
+description = "Hands-on experiments with LLM inference and serving"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.32,<3",
+]
